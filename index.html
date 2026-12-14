@@ -963,6 +963,54 @@
             }
         }
 
+
+        /* ===== 文字を大きく・読みやすく（8年12月14日） ===== */
+        .visit-buttons button,
+        .menu-sections button,
+        .symptoms button,
+        .irradiations button,
+        .options button {
+            font-size: 18px;
+            line-height: 1.45;
+            white-space: normal;
+        }
+
+        .info-textmemo {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .info-text {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        #treatment-text {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* 文の途中の中途半端な位置で改行されないよう、区切りごとにまとめる */
+        .nw {
+            display: inline-block;
+        }
+
+        /* おまかせケアカラーセットの見出し内の説明 */
+        .set-catch {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.95em;
+            color: #fff;
+        }
+
+        .set-sub {
+            display: block;
+            margin-top: 4px;
+            font-weight: normal;
+            font-size: 0.85em;
+            color: #fff;
+        }
+
     </style>
 </head>
 
@@ -1009,11 +1057,11 @@
             </div>
             <div class="symptoms">
                 <button type="button" onclick="selectSymptom(this, 'treatment1')" data-name="リタッチ2cm以内" data-price="3080">リタッチ2cm以内<br><small>2,800円（税込3,080円）</small></button>
-                <div class="info-textmemo">※2cm以上伸びた部分がある場合、こちらのメニューはご選択いただくことができません</div>
+                <div class="info-textmemo"><span class="nw">※2cm以上伸びた部分がある場合、</span><span class="nw">こちらのメニューは</span><span class="nw">ご選択いただくことが</span><span class="nw">できません</span></div>
                 <button type="button" onclick="selectSymptom(this, 'treatment13')" data-name="リタッチ2cm以上" data-price="3630">リタッチ2cm以上<br><small>3,300円（税込3,630円）</small></button>
-                <div class="info-textmemo">※前回の毛染めから約4週間以上経過していて2cm以上のリタッチまたは、ショートヘアの方の全体染めにオススメです</div>
+                <div class="info-textmemo"><span class="nw">※前回の毛染めから</span><span class="nw">約4週間以上経過していて</span><span class="nw">2cm以上のリタッチまたは、</span><span class="nw">ショートヘアの方の</span><span class="nw">全体染めにオススメです</span></div>
                 <button type="button" onclick="selectSymptom(this, 'treatment2')" data-name="全体染めショート" data-price="3630">全体染めショート<br>（肩上までのショートヘアの方対象）<br><small>3,300円（税込3,630円）</small></button>
-                <div class="info-textmemo">※前回の毛染めから約4週間以上経過していて2cm以上のリタッチまたは、ショートヘアの方の全体染めにオススメです</div>
+                <div class="info-textmemo"><span class="nw">※前回の毛染めから</span><span class="nw">約4週間以上経過していて</span><span class="nw">2cm以上のリタッチまたは、</span><span class="nw">ショートヘアの方の</span><span class="nw">全体染めにオススメです</span></div>
                 <button type="button" onclick="selectSymptom(this, 'treatment3')" data-name="全体染めロング" data-price="4290">全体染めロング<br>（肩以上ミディアム〜ロングの方対象）<br><small>3,900円（税込4,290円）</small></button>
             </div>
             <div class="highlight-background">
@@ -1035,23 +1083,23 @@
 
         <div id="omakase" class="menu-section">
             <div class="highlight-background">
-                <span class="highlight-text">♦︎MINTおまかせケアカラーセット♦︎<br><span style="font-weight:normal; opacity:0.8; font-size:0.8em;">※プレックス or コラーゲン＋アルカリ除去</span></span>
+                <span class="highlight-text">♦︎MINTおまかせケアカラーセット♦︎<span class="set-catch"><span class="nw">カラー料金＋2,500円（税込2,750円）で</span><span class="nw">ダメージ予防とヘアケアが完璧！</span></span><span class="set-sub"><span class="nw">※プレックス or コラーゲン</span><span class="nw">＋アルカリ除去</span><span class="nw">＋潤いUPケアトリートメント</span></span></span>
             </div>
             <div class="symptoms">
                 <button type="button" onclick="selectSymptom(this, 'treatment11')" data-price="0">おまかせケアカラー施術内容はこちら</button>
             </div>
             <div class="highlight-background">
-                <span class="highlight-text">※染める範囲は下のボタンからお選び下さい<br><span style="font-weight:normal; opacity:0.7; font-size:0.8em;">※コラーゲンカラーに変更可</span></span>
+                <span class="highlight-text">※染める範囲は下のボタンからお選び下さい<span class="set-sub">※コラーゲンカラーに変更可</span></span>
             </div>
             <div class="irradiations">
                 <button type="button" onclick="selectirradiations(this)" data-price="5830">リタッチ2cm以内</button>
-                <div class="info-textmemo">料金：5,300円（税込5,830円）<br>※2cm以上伸びた部分がある場合、こちらのメニューはご選択いただくことができません</div>
+                <div class="info-textmemo">料金：5,300円（税込5,830円）<br><span class="nw">（カラー2,800円</span><span class="nw">＋ケアセット2,500円）</span><br><span class="nw">※2cm以上伸びた部分がある場合、</span><span class="nw">こちらのメニューは</span><span class="nw">ご選択いただくことが</span><span class="nw">できません</span></div>
                 <button type="button" onclick="selectirradiations(this)" data-price="6380">リタッチ2cm以上</button>
-                <div class="info-textmemo">料金：5,800円（税込6,380円）<br>※前回の毛染めから約4週間以上経過していて2cm以上のリタッチまたは、ショートヘアの方の全体染めにオススメです</div>
+                <div class="info-textmemo">料金：5,800円（税込6,380円）<br><span class="nw">（カラー3,300円</span><span class="nw">＋ケアセット2,500円）</span><br><span class="nw">※前回の毛染めから</span><span class="nw">約4週間以上経過していて</span><span class="nw">2cm以上のリタッチまたは、</span><span class="nw">ショートヘアの方の</span><span class="nw">全体染めにオススメです</span></div>
                 <button type="button" onclick="selectirradiations(this)" data-price="6380">全体染めショート</button>
-                <div class="info-textmemo">料金：5,800円（税込6,380円）<br>※肩上までのショートヘアの方対象<br>※前回の毛染めから約4週間以上経過していて2cm以上のリタッチまたは、ショートヘアの方の全体染めにオススメです</div>
+                <div class="info-textmemo">料金：5,800円（税込6,380円）<br><span class="nw">（カラー3,300円</span><span class="nw">＋ケアセット2,500円）</span><br>※肩上までのショートヘアの方対象<br><span class="nw">※前回の毛染めから</span><span class="nw">約4週間以上経過していて</span><span class="nw">2cm以上のリタッチまたは、</span><span class="nw">ショートヘアの方の</span><span class="nw">全体染めにオススメです</span></div>
                 <button type="button" onclick="selectirradiations(this)" data-price="7040">全体染めロング</button>
-                <div class="info-textmemo">料金：6,400円（税込7,040円）<br>※肩以上ミディアム〜ロングの方対象</div>
+                <div class="info-textmemo">料金：6,400円（税込7,040円）<br><span class="nw">（カラー3,900円</span><span class="nw">＋ケアセット2,500円）</span><br>※肩以上ミディアム〜ロングの方対象</div>
             </div>
         </div>
 
