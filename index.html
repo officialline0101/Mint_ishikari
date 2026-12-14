@@ -1010,7 +1010,7 @@
             <div class="symptoms">
                 <button type="button" onclick="selectSymptom(this, 'treatment1')" data-name="リタッチ2cm以内" data-price="3080">リタッチ2cm以内<br><small>2,800円（税込3,080円）</small></button>
                 <div class="info-textmemo">※2cm以上伸びた部分がある場合、こちらのメニューはご選択いただくことができません</div>
-                <button type="button" onclick="selectSymptom(this, 'treatment13')" data-name="リタッチ2cm以上" data-price="0">リタッチ2cm以上</button>
+                <button type="button" onclick="selectSymptom(this, 'treatment13')" data-name="リタッチ2cm以上" data-price="3630">リタッチ2cm以上<br><small>3,300円（税込3,630円）</small></button>
                 <div class="info-textmemo">※前回の毛染めから約4週間以上経過している方におすすめです</div>
                 <button type="button" onclick="selectSymptom(this, 'treatment2')" data-name="全体染めショート（肩上まで）" data-price="3630">全体染めショート<br>（肩上まで）<br><small>3,300円（税込3,630円）</small></button>
                 <div class="info-textmemo">※ショートヘア対象メニュー</div>
@@ -1457,7 +1457,7 @@ if (savedGender) {
             if (treatmentId === 'treatment1') {
                 treatmentText.innerHTML = `<div style="text-align: left;">（根元2cm以内）</div><div style="text-align: right;"><strong>料金：2,800円（税込3,080円）</strong></div>`;
             } else if (treatmentId === 'treatment13') {
-                treatmentText.innerHTML = `<div style="text-align: left;">（根元2cm以上）</div>`;
+                treatmentText.innerHTML = `<div style="text-align: left;">（根元2cm以上）</div><div style="text-align: right;"><strong>料金：3,300円（税込3,630円）</strong></div>`;
             } else if (treatmentId === 'treatment2') {
                 treatmentText.innerHTML = `<div style="text-align: left;">（肩上まで）</div><div style="text-align: right;"><strong>料金：3,300円（税込3,630円）</strong></div>`;
             } else if (treatmentId === 'treatment3') {
