@@ -1011,11 +1011,10 @@
                 <button type="button" onclick="selectSymptom(this, 'treatment1')" data-name="リタッチ2cm以内" data-price="3080">リタッチ2cm以内<br><small>2,800円（税込3,080円）</small></button>
                 <div class="info-textmemo">※2cm以上伸びた部分がある場合、こちらのメニューはご選択いただくことができません</div>
                 <button type="button" onclick="selectSymptom(this, 'treatment13')" data-name="リタッチ2cm以上" data-price="3630">リタッチ2cm以上<br><small>3,300円（税込3,630円）</small></button>
-                <div class="info-textmemo">※前回の毛染めから約4週間以上経過している方におすすめです</div>
-                <button type="button" onclick="selectSymptom(this, 'treatment2')" data-name="全体染めショート（肩上まで）" data-price="3630">全体染めショート<br>（肩上まで）<br><small>3,300円（税込3,630円）</small></button>
-                <div class="info-textmemo">※ショートヘア対象メニュー</div>
-                <button type="button" onclick="selectSymptom(this, 'treatment3')" data-name="全体染め ロング" data-price="4290">全体染め ロング<br>(肩ライン以上)<br><small>3,900円（税込4,290円）</small></button>
-                <div class="info-textmemo">※ミディアム〜ロングヘア対象メニュー</div>
+                <div class="info-textmemo">※前回の毛染めから約4週間以上経過していて2cm以上のリタッチまたは、ショートヘアの方の全体染めにオススメです</div>
+                <button type="button" onclick="selectSymptom(this, 'treatment2')" data-name="全体染めショート" data-price="3630">全体染めショート<br>（肩上までのショートヘアの方対象）<br><small>3,300円（税込3,630円）</small></button>
+                <div class="info-textmemo">※前回の毛染めから約4週間以上経過していて2cm以上のリタッチまたは、ショートヘアの方の全体染めにオススメです</div>
+                <button type="button" onclick="selectSymptom(this, 'treatment3')" data-name="全体染めロング" data-price="4290">全体染めロング<br>（肩以上ミディアム〜ロングの方対象）<br><small>3,900円（税込4,290円）</small></button>
             </div>
             <div class="highlight-background">
                 <span class="highlight-text">オプション（複数選択可能）</span>
@@ -1045,12 +1044,14 @@
                 <span class="highlight-text">※染める範囲は下のボタンからお選び下さい<br><span style="font-weight:normal; opacity:0.7; font-size:0.8em;">※コラーゲンカラーに変更可</span></span>
             </div>
             <div class="irradiations">
-                <button type="button" onclick="selectirradiations(this)" data-price="5830">根元染め2cm以内</button>
+                <button type="button" onclick="selectirradiations(this)" data-price="5830">リタッチ2cm以内</button>
                 <div class="info-textmemo">料金：5,300円（税込5,830円）<br>※2cm以上伸びた部分がある場合、こちらのメニューはご選択いただくことができません</div>
-                <button type="button" onclick="selectirradiations(this)" data-price="6380">根元染め2cm以上〜肩上までの範囲</button>
-                <div class="info-textmemo">料金：5,800円（税込6,380円）<br>※ショートヘア対象メニュー</div>
-                <button type="button" onclick="selectirradiations(this)" data-price="7040">全体染めロング(肩より下までの範囲)</button>
-                <div class="info-textmemo">料金：6,400円（税込7,040円）<br>※ミディアム〜ロングヘア対象メニュー</div>
+                <button type="button" onclick="selectirradiations(this)" data-price="6380">リタッチ2cm以上</button>
+                <div class="info-textmemo">料金：5,800円（税込6,380円）<br>※前回の毛染めから約4週間以上経過していて2cm以上のリタッチまたは、ショートヘアの方の全体染めにオススメです</div>
+                <button type="button" onclick="selectirradiations(this)" data-price="6380">全体染めショート</button>
+                <div class="info-textmemo">料金：5,800円（税込6,380円）<br>※肩上までのショートヘアの方対象<br>※前回の毛染めから約4週間以上経過していて2cm以上のリタッチまたは、ショートヘアの方の全体染めにオススメです</div>
+                <button type="button" onclick="selectirradiations(this)" data-price="7040">全体染めロング</button>
+                <div class="info-textmemo">料金：6,400円（税込7,040円）<br>※肩以上ミディアム〜ロングの方対象</div>
             </div>
         </div>
 
@@ -1227,9 +1228,10 @@
             'コラーゲンカラー（前処理付）': 0,
             '潤いUPケアトリートメント': 0,
             '頭皮保護ガード': 0,
-            '根元染め2cm以内': 0,
-            '根元染め2cm以上〜肩上までの範囲': 0,
-            '全体染めロング(肩より下までの範囲)': 0
+            'リタッチ2cm以内': 0,
+            'リタッチ2cm以上': 0,
+            '全体染めショート': 0,
+            '全体染めロング': 0
         };
 
         let selectedirradiationsTime = 0; // 訪問回数で選択された時間
@@ -1237,8 +1239,8 @@
         let menuTimes = {
             'リタッチ2cm以内': 1,
             'リタッチ2cm以上': 1,
-            '全体染めショート（肩上まで）': 1,
-            '全体染め ロング': 1,
+            '全体染めショート': 1,
+            '全体染めロング': 1,
             'おまかせケアカラー施術内容はこちら': 1,
             'メニューを現地で決める方はこちらを選択してください': 1
         };
@@ -1459,9 +1461,9 @@ if (savedGender) {
             } else if (treatmentId === 'treatment13') {
                 treatmentText.innerHTML = `<div style="text-align: left;">（根元2cm以上）</div><div style="text-align: right;"><strong>料金：3,300円（税込3,630円）</strong></div>`;
             } else if (treatmentId === 'treatment2') {
-                treatmentText.innerHTML = `<div style="text-align: left;">（肩上まで）</div><div style="text-align: right;"><strong>料金：3,300円（税込3,630円）</strong></div>`;
+                treatmentText.innerHTML = `<div style="text-align: left;">（肩上までのショートヘアの方対象）</div><div style="text-align: right;"><strong>料金：3,300円（税込3,630円）</strong></div>`;
             } else if (treatmentId === 'treatment3') {
-                treatmentText.innerHTML = `<div style="text-align: left;">（肩ライン以上）</div><div style="text-align: right;"><strong>料金：3,900円（税込4,290円）</strong></div>`;
+                treatmentText.innerHTML = `<div style="text-align: left;">（肩以上ミディアム〜ロングの方対象）</div><div style="text-align: right;"><strong>料金：3,900円（税込4,290円）</strong></div>`;
             } else if (treatmentId === 'treatment11') {
                 treatmentText.innerHTML = `<div style="text-align: left;">❶塗布前に栄養補給<br>❷内部強化プレックスカラー<br>❸シャンプー後に処理&アルカリ除去<br>❹潤いUPケアトリートメント</div><div style="text-align: left; font-size:0.85em; color:#888;">※染める範囲は下のボタンからお選び下さい<br>※コラーゲンカラーに変更可</div>`;
             } else if (treatmentId === 'treatment12') {
