@@ -1882,11 +1882,12 @@ for (let i = 0; i < 7; i++) {
             continue;
         }
 
-        // 20分後の時間を計算
-        const nowPlus20 = new Date(now.getTime() + 20 * 60 * 1000);
+        // 予約の締め切り：開始時刻の何分前までLINE予約を受け付けるか（分）
+        const BOOKING_CUTOFF_MINUTES = 5;
+        const bookingCutoff = new Date(now.getTime() + BOOKING_CUTOFF_MINUTES * 60 * 1000);
 
-        // リアルタイムで+20分後までの時間帯を✕にする
-        if (slotStart < nowPlus20) {
+        // 今から締め切り（5分後）までに始まる時間帯は✕にする
+        if (slotStart < bookingCutoff) {
             cell.textContent = '✕';
             cell.classList.add('unavailable');
             continue;
